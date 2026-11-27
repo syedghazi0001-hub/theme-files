@@ -1,0 +1,6 @@
+Aspire Lab theme Why Choose carousel photo sources
+Pexels License: https://www.pexels.com/license/ . Photo pages listed each selected photograph as Free at time of selection. Review the current license before reuse/redistribution. Attribution is not required by Pexels but is recorded here for traceability. Stock imagery does not imply model endorsement.
+
+- `aspire-why-lab.webp` — branch slide: A Receptionist Holding a Tablet, Cedric Fauntleroy, https://www.pexels.com/photo/a-receptionist-holding-a-tablet-4269271/ (photo ID 4269271).
+- `aspire-why-sample.webp` — collection slide: Nurse Testing Patient, Gustavo Fring, https://www.pexels.com/photo/nurse-testing-patient-6285378/ (photo ID 6285378). Depicts a clinic blood draw, not a home visit.
+- `aspire-why-online.webp` — online-services slide: Doctor in Scrubs Using a Smartphone and a Tablet for Online Medical Consultation, Tessy Agbonome, https://www.pexels.com/photo/doctor-in-scrubs-using-a-smartphone-and-a-tablet-for-online-medical-consultation-19957215/ (photo ID 19957215).

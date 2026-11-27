@@ -1,0 +1,14 @@
+<svg class="illustration-svg process-scientist-art" viewBox="0 0 600 400" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+  <path d="M67 248c-29-63 7-151 93-171 58-56 169-46 205 6 90-2 153 67 120 144-15 36-56 50-94 57H130c-30-5-52-17-63-36Z" fill="#e7f4ec"/>
+  <circle cx="479" cy="83" r="42" fill="#fff"/><circle cx="479" cy="83" r="22" fill="#f9dfe0"/><path d="M479 49v68m-34-34h68" stroke="#c51f2b" stroke-width="9" stroke-linecap="round"/>
+  <ellipse cx="305" cy="354" rx="225" ry="19" fill="#dbe7df"/>
+  <!-- microscope and bench -->
+  <path d="M117 280h218" stroke="#20292e" stroke-width="15" stroke-linecap="round"/><path d="M177 279c-7-46 6-77 43-99l36-22 22 29-43 30c-16 12-22 28-21 62" fill="#fff" stroke="#20292e" stroke-width="13" stroke-linejoin="round"/><path d="m244 156 32-36 47 40-30 35z" fill="#15904f" stroke="#20292e" stroke-width="12" stroke-linejoin="round"/><path d="m286 119 31-38 43 36-32 39z" fill="#f5f8f6" stroke="#20292e" stroke-width="12" stroke-linejoin="round"/><path d="m320 82 23-28 37 32-23 28z" fill="#c51f2b" stroke="#20292e" stroke-width="11" stroke-linejoin="round"/><path d="M253 204h71m-64 16h53" stroke="#15904f" stroke-width="10" stroke-linecap="round"/><path d="M242 282c0-26 21-47 47-47s47 21 47 47" fill="#d7eee0" stroke="#20292e" stroke-width="12"/>
+  <!-- technician in lab coat -->
+  <path d="M358 326c2-56 13-104 43-126l41 3c35 25 45 67 47 123Z" fill="#fff" stroke="#20292e" stroke-width="13" stroke-linejoin="round"/><path d="m402 205 23 45 25-44 23 120h-98z" fill="#eaf5ee" stroke="#15904f" stroke-width="10" stroke-linejoin="round"/><path d="M399 109c0-42 23-68 58-68 38 0 60 29 56 70l-8 33c-8 28-27 43-50 43-29 0-49-19-55-47Z" fill="#f2bd98" stroke="#20292e" stroke-width="12"/><path d="M398 113c-8-41 12-83 59-83 43 0 67 32 55 83-17-5-30-19-36-39-18 23-44 35-78 39Z" fill="#27343b" stroke="#20292e" stroke-width="11" stroke-linejoin="round"/><path d="M424 119h3m43 0h3" stroke="#20292e" stroke-width="9" stroke-linecap="round"/><path d="M439 143c8 6 16 6 24 0" stroke="#a94442" stroke-width="7" stroke-linecap="round"/>
+  <!-- hand carefully raising a sample vial -->
+  <path class="scientist-arm" d="M383 235c-27 7-44 27-49 47l-22 19c-12 11-2 30 13 27l39-24c15-12 27-26 37-42" fill="#f2bd98" stroke="#20292e" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+  <g class="scientist-vial"><path d="M323 176h47m-38 0v18l-15 35a19 19 0 0 0 17 27h25a19 19 0 0 0 17-27l-15-35v-18" fill="#fff" stroke="#20292e" stroke-width="10" stroke-linejoin="round"/><path class="sample-fluid" d="M327 228h39l7 16a15 15 0 0 1-14 12h-25a15 15 0 0 1-14-12z" fill="#c51f2b"/></g>
+  <circle class="scientist-glint" cx="349" cy="205" r="8" fill="#fff"/>
+  <path d="M138 319h213" stroke="#15904f" stroke-width="9" stroke-linecap="round"/><circle cx="151" cy="319" r="13" fill="#c51f2b"/><circle cx="337" cy="319" r="13" fill="#15904f"/>
+</svg>

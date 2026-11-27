@@ -1,0 +1,16 @@
+<svg class="illustration-svg process-report-art" viewBox="0 0 600 400" fill="none" aria-hidden="true">
+  <ellipse cx="290" cy="343" rx="230" ry="18" fill="#e9edf1"/>
+  <rect x="82" y="48" width="360" height="286" rx="24" fill="#20282e"/>
+  <rect x="94" y="62" width="336" height="254" rx="14" fill="#fff"/>
+  <path d="M94 108h336" stroke="#e5e9ed" stroke-width="4"/>
+  <circle cx="116" cy="84" r="6" fill="#c81924"/><circle cx="137" cy="84" r="6" fill="#e0a33c"/><circle cx="158" cy="84" r="6" fill="#149447"/>
+  <rect x="121" y="132" width="89" height="150" rx="12" fill="#f7f8fa" stroke="#e2e6eb" stroke-width="2"/>
+  <path d="M139 155h51M139 171h39M139 199h51M139 215h42M139 243h50M139 259h35" stroke="#a4adb5" stroke-width="5" stroke-linecap="round"/>
+  <rect x="231" y="132" width="171" height="75" rx="12" fill="#f5fbf7" stroke="#c5e4d0" stroke-width="2"/>
+  <circle cx="263" cy="169" r="18" fill="#149447" opacity=".13"/><path d="m254 169 7 7 13-15" stroke="#149447" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path class="report-lines" d="M293 160h91m-91 17h68" stroke="#59636d" stroke-width="5" stroke-linecap="round"/>
+  <rect x="231" y="223" width="171" height="59" rx="10" fill="#fff5f5" stroke="#f1cdd0" stroke-width="2"/>
+  <path class="report-lines report-lines-delay" d="M251 245h130m-130 17h92" stroke="#87919a" stroke-width="4" stroke-linecap="round"/>
+  <g class="report-float"><circle cx="463" cy="134" r="44" fill="#fff" stroke="#149447" stroke-width="4"/><path d="m444 134 13 13 25-29" stroke="#149447" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <rect x="193" y="335" width="142" height="12" rx="6" fill="#cbd2d9"/>
+</svg>

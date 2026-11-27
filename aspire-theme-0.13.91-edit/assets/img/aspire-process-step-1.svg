@@ -1,0 +1,27 @@
+<svg viewBox="0 0 500 350" xmlns="http://www.w3.org/2000/svg"><style>@keyframes aspireIllustrationFloat{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}.svg-float{transform-box:fill-box;transform-origin:center;animation:aspireIllustrationFloat 3.5s ease-in-out infinite}</style>
+          <rect width="500" height="350" fill="#FFF9F9"/>
+          <circle cx="250" cy="175" r="120" fill="#B30000" fill-opacity="0.05"/>
+          <g class="svg-float">
+            <!-- Phone Body -->
+            <rect x="175" y="45" width="150" height="260" rx="22" fill="#1A1A1A"/>
+            <rect x="183" y="55" width="134" height="240" rx="16" fill="#FFFFFF"/>
+            <rect x="225" y="62" width="50" height="6" rx="3" fill="#E5E5E5"/>
+            <!-- App Header -->
+            <rect x="195" y="80" width="110" height="36" rx="8" fill="#B30000"/>
+            <rect x="205" y="92" width="60" height="6" rx="3" fill="#FFFFFF"/>
+            <rect x="205" y="103" width="40" height="4" rx="2" fill="#FFCCCC"/>
+            <!-- Test List Items -->
+            <rect x="195" y="128" width="110" height="32" rx="6" fill="#F8F8F8" stroke="#E5E5E5"/>
+            <circle cx="210" cy="144" r="6" fill="#B30000"/>
+            <rect x="224" y="141" width="65" height="6" rx="3" fill="#1A1A1A"/>
+            <rect x="195" y="170" width="110" height="32" rx="6" fill="#F8F8F8" stroke="#E5E5E5"/>
+            <circle cx="210" cy="186" r="6" fill="#B30000"/>
+            <rect x="224" y="183" width="55" height="6" rx="3" fill="#1A1A1A"/>
+            <!-- Confirm Slot -->
+            <rect x="195" y="218" width="110" height="28" rx="14" fill="#B30000"/>
+            <rect x="222" y="229" width="56" height="6" rx="3" fill="#FFFFFF"/>
+            <!-- Floating Call Badge -->
+            <circle cx="345" cy="110" r="28" fill="#FFFFFF" stroke="#B30000" stroke-width="2.5"/>
+            <path d="M337 102c1.5-1.5 3.5-1.5 5 0l3 3c1.5 1.5 1.5 3.5 0 5l-1.5 1.5c2 3.5 5 6.5 8.5 8.5l1.5-1.5c1.5-1.5 3.5-1.5 5 0l3 3c1.5 1.5 1.5 3.5 0 5l-2 2c-3 3-8 2.5-13-1.5s-10.5-9.5-13-14.5c-2.5-5-3-10 0-13l2-2z" fill="#B30000" transform="translate(-4, -3) scale(0.95)"/>
+          </g>
+        </svg>

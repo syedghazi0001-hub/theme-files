@@ -1,0 +1,668 @@
+<!-- Aspire Lahore Lab - CEO's Message (Complete Interactive Leadership Experience) -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@600;700;800&display=swap" rel="stylesheet">
+
+<style>
+  :root {
+    --al-red: #B30000;
+    --al-red-dark: #8A0000;
+    --al-red-soft: rgba(179, 0, 0, 0.06);
+    --al-black: #1A1A1A;
+    --al-dark: #242424;
+    --al-white: #FFFFFF;
+    --al-surface: #F8F8F9;
+    --al-border: #E5E5E8;
+    --al-muted: #55555C;
+  }
+
+  .al-master-ceo {
+    font-family: 'Inter', sans-serif;
+    background: var(--al-white);
+    color: var(--al-black);
+    padding: 72px 20px;
+    box-sizing: border-box;
+  }
+
+  .al-master-ceo *, .al-master-ceo *::before, .al-master-ceo *::after {
+    box-sizing: border-box;
+  }
+
+  .al-wrap {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 36px;
+  }
+
+  /* 1. Top Header + Live ECG */
+  .al-top-bar {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    flex-wrap: wrap;
+    gap: 20px;
+    border-bottom: 2px solid var(--al-black);
+    padding-bottom: 22px;
+  }
+
+  .al-kicker {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    font-family: 'Poppins', sans-serif;
+    font-size: 0.78rem;
+    font-weight: 700;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--al-red);
+    margin-bottom: 8px;
+  }
+
+  .al-kicker-dot {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: var(--al-red);
+    animation: alBlink 1.6s infinite;
+  }
+
+  @keyframes alBlink {
+    0%, 100% { opacity: 1; transform: scale(1); }
+    50% { opacity: 0.4; transform: scale(0.8); }
+  }
+
+  .al-main-title {
+    font-family: 'Poppins', sans-serif;
+    font-size: clamp(2rem, 3.8vw, 3rem);
+    font-weight: 800;
+    line-height: 1.12;
+    margin: 0;
+    color: var(--al-black);
+  }
+
+  .al-main-title span {
+    color: var(--al-red);
+  }
+
+  .al-ecg-wrap {
+    width: 280px;
+    height: 44px;
+  }
+
+  .al-ecg-line {
+    fill: none;
+    stroke: var(--al-red);
+    stroke-width: 2.5;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+    stroke-dasharray: 420;
+    stroke-dashoffset: 420;
+    animation: alEcg 3.2s linear infinite;
+  }
+
+  @keyframes alEcg {
+    0% { stroke-dashoffset: 420; opacity: 0.25; }
+    50% { opacity: 1; }
+    100% { stroke-dashoffset: 0; opacity: 0.25; }
+  }
+
+  /* 2. Main Split: Portrait Card + Interactive Dossier */
+  .al-hero-grid {
+    display: grid;
+    grid-template-columns: 370px 1fr;
+    gap: 32px;
+    align-items: stretch;
+  }
+
+  /* Left Portrait Card */
+  .al-profile-box {
+    background: var(--al-black);
+    color: var(--al-white);
+    border-radius: 24px;
+    padding: 24px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    box-shadow: 0 24px 50px rgba(26, 26, 26, 0.16);
+    position: relative;
+    overflow: hidden;
+  }
+
+  .al-photo-frame {
+    position: relative;
+    border-radius: 16px;
+    overflow: hidden;
+    aspect-ratio: 4 / 4.6;
+    border: 2px solid rgba(255, 255, 255, 0.12);
+    margin-bottom: 20px;
+  }
+
+  .al-photo-frame img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: top center;
+    display: block;
+    transition: transform 0.5s ease;
+  }
+
+  .al-profile-box:hover .al-photo-frame img {
+    transform: scale(1.04);
+  }
+
+  .al-scan-beam {
+    position: absolute;
+    left: 0;
+    right: 0;
+    height: 2px;
+    background: linear-gradient(90deg, transparent, #FF4D4D, transparent);
+    box-shadow: 0 0 10px #FF4D4D;
+    animation: alBeam 4s ease-in-out infinite;
+  }
+
+  @keyframes alBeam {
+    0%, 100% { top: 6%; opacity: 0; }
+    20%, 80% { opacity: 0.85; }
+    50% { top: 92%; }
+  }
+
+  .al-ceo-name {
+    font-family: 'Poppins', sans-serif;
+    font-size: 1.4rem;
+    font-weight: 700;
+    margin: 0 0 4px 0;
+    color: var(--al-white);
+  }
+
+  .al-ceo-role {
+    font-size: 0.82rem;
+    font-weight: 600;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: #FF4D4D;
+    margin: 0 0 18px 0;
+  }
+
+  .al-quick-stats {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+    border-top: 1px solid rgba(255, 255, 255, 0.12);
+    padding-top: 16px;
+  }
+
+  .al-qstat {
+    background: var(--al-dark);
+    padding: 12px;
+    border-radius: 12px;
+    border: 1px solid rgba(255, 255, 255, 0.06);
+  }
+
+  .al-qstat strong {
+    display: block;
+    font-family: 'Poppins', sans-serif;
+    font-size: 1.05rem;
+    color: var(--al-white);
+  }
+
+  .al-qstat span {
+    font-size: 0.75rem;
+    color: #A1A1AA;
+  }
+
+  /* Right Interactive Dossier */
+  .al-dossier {
+    background: var(--al-surface);
+    border: 1px solid var(--al-border);
+    border-radius: 24px;
+    padding: 36px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+  }
+
+  .al-tabs {
+    display: inline-flex;
+    background: var(--al-white);
+    padding: 6px;
+    border-radius: 12px;
+    border: 1px solid var(--al-border);
+    gap: 6px;
+    margin-bottom: 24px;
+    flex-wrap: wrap;
+  }
+
+  .al-tab {
+    font-family: 'Poppins', sans-serif;
+    font-size: 0.85rem;
+    font-weight: 600;
+    padding: 10px 18px;
+    border-radius: 8px;
+    border: none;
+    background: transparent;
+    color: var(--al-muted);
+    cursor: pointer;
+    transition: all 0.25s ease;
+  }
+
+  .al-tab.active {
+    background: var(--al-red);
+    color: var(--al-white);
+    box-shadow: 0 6px 14px rgba(179, 0, 0, 0.22);
+  }
+
+  .al-tab-pane {
+    display: none;
+    animation: alFade 0.3s ease;
+  }
+
+  .al-tab-pane.active {
+    display: block;
+  }
+
+  @keyframes alFade {
+    from { opacity: 0; transform: translateY(6px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+
+  .al-quote-box {
+    background: var(--al-white);
+    border-left: 5px solid var(--al-red);
+    padding: 22px 26px;
+    border-radius: 0 16px 16px 0;
+    margin: 0 0 22px 0;
+    font-family: 'Poppins', sans-serif;
+    font-size: 1.18rem;
+    font-weight: 600;
+    line-height: 1.55;
+    color: var(--al-black);
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.03);
+  }
+
+  .al-copy p {
+    font-size: 1rem;
+    line-height: 1.78;
+    color: #333338;
+    margin: 0 0 16px 0;
+  }
+
+  /* Signature & CTA Footer */
+  .al-dossier-foot {
+    margin-top: 24px;
+    padding-top: 22px;
+    border-top: 1px solid var(--al-border);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 16px;
+  }
+
+  .al-sig-group {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+  }
+
+  .al-sig-svg {
+    width: 110px;
+    height: 36px;
+    stroke: var(--al-red);
+    fill: none;
+    stroke-width: 2;
+    stroke-linecap: round;
+  }
+
+  .al-sig-text strong {
+    display: block;
+    font-family: 'Poppins', sans-serif;
+    font-size: 1rem;
+    color: var(--al-black);
+  }
+
+  .al-sig-text span {
+    font-size: 0.8rem;
+    color: var(--al-muted);
+  }
+
+  .al-btn-group {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+  }
+
+  .al-btn-primary {
+    font-family: 'Poppins', sans-serif;
+    font-size: 0.85rem;
+    font-weight: 600;
+    background: var(--al-red);
+    color: var(--al-white);
+    padding: 11px 20px;
+    border-radius: 999px;
+    text-decoration: none;
+    transition: background 0.25s ease, transform 0.25s ease;
+  }
+
+  .al-btn-primary:hover {
+    background: var(--al-red-dark);
+    transform: translateY(-2px);
+  }
+
+  .al-btn-outline {
+    font-family: 'Poppins', sans-serif;
+    font-size: 0.85rem;
+    font-weight: 600;
+    background: var(--al-white);
+    color: var(--al-black);
+    border: 1px solid var(--al-black);
+    padding: 11px 20px;
+    border-radius: 999px;
+    text-decoration: none;
+    transition: all 0.25s ease;
+  }
+
+  .al-btn-outline:hover {
+    background: var(--al-black);
+    color: var(--al-white);
+  }
+
+  /* 3. 4-Card Diagnostic Excellence Grid */
+  .al-pillars-row {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 18px;
+  }
+
+  .al-pillar-card {
+    background: var(--al-white);
+    border: 1px solid var(--al-border);
+    border-radius: 18px;
+    padding: 24px 20px;
+    transition: all 0.28s ease;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .al-pillar-card::after {
+    content: "";
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 3px;
+    background: var(--al-red);
+    transform: scaleX(0);
+    transform-origin: left;
+    transition: transform 0.3s ease;
+  }
+
+  .al-pillar-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 16px 32px rgba(26, 26, 26, 0.07);
+    border-color: rgba(179, 0, 0, 0.3);
+  }
+
+  .al-pillar-card:hover::after {
+    transform: scaleX(1);
+  }
+
+  .al-pillar-icon {
+    width: 44px;
+    height: 44px;
+    border-radius: 12px;
+    background: var(--al-red-soft);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 14px;
+  }
+
+  .al-pillar-icon svg {
+    width: 22px;
+    height: 22px;
+    stroke: var(--al-red);
+  }
+
+  .al-pillar-card h4 {
+    font-family: 'Poppins', sans-serif;
+    font-size: 1rem;
+    font-weight: 700;
+    margin: 0 0 6px 0;
+    color: var(--al-black);
+  }
+
+  .al-pillar-card p {
+    font-size: 0.85rem;
+    line-height: 1.55;
+    color: var(--al-muted);
+    margin: 0;
+  }
+
+  /* 4. Interactive Journey Milestone Strip */
+  .al-journey-strip {
+    background: var(--al-black);
+    color: var(--al-white);
+    border-radius: 20px;
+    padding: 28px 32px;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+  }
+
+  .al-step {
+    position: relative;
+    padding-left: 16px;
+    border-left: 2px solid rgba(255, 255, 255, 0.15);
+  }
+
+  .al-step span {
+    font-family: 'Poppins', sans-serif;
+    font-size: 0.75rem;
+    font-weight: 700;
+    color: #FF4D4D;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    display: block;
+    margin-bottom: 4px;
+  }
+
+  .al-step strong {
+    font-family: 'Poppins', sans-serif;
+    font-size: 0.98rem;
+    display: block;
+    margin-bottom: 4px;
+  }
+
+  .al-step p {
+    font-size: 0.8rem;
+    color: #A1A1AA;
+    margin: 0;
+    line-height: 1.45;
+  }
+
+  /* Responsive */
+  @media (max-width: 1024px) {
+    .al-hero-grid { grid-template-columns: 1fr; }
+    .al-pillars-row { grid-template-columns: repeat(2, 1fr); }
+    .al-journey-strip { grid-template-columns: repeat(2, 1fr); }
+    .al-ecg-wrap { display: none; }
+  }
+
+  @media (max-width: 600px) {
+    .al-pillars-row, .al-journey-strip { grid-template-columns: 1fr; }
+    .al-dossier { padding: 24px 20px; }
+  }
+</style>
+
+<section class="al-master-ceo">
+  <div class="al-wrap">
+
+    <!-- 1. Top Header + Live ECG -->
+    <header class="al-top-bar">
+      <div>
+        <div class="al-kicker">
+          <span class="al-kicker-dot"></span>
+          Executive Leadership &amp; Vision
+        </div>
+        <h1 class="al-main-title">The Pulse Behind <span>Aspire Lab</span></h1>
+      </div>
+      <div class="al-ecg-wrap" aria-hidden="true">
+        <svg viewBox="0 0 280 44" width="100%" height="100%">
+          <path class="al-ecg-line" d="M0,22 L60,22 L70,22 L78,8 L88,38 L98,3 L108,41 L118,22 L138,22 L148,16 L158,22 L280,22" />
+        </svg>
+      </div>
+    </header>
+
+    <!-- 2. Main Split: Portrait Card + Interactive Dossier -->
+    <div class="al-hero-grid">
+      <aside class="al-profile-box">
+        <div>
+          <div class="al-photo-frame">
+            <!-- Replace with your WordPress Media URL -->
+            <img src="YOUR_CEO_IMAGE_URL_HERE" alt="Mr. Qamar Zaman - CEO, Aspire Lahore Lab">
+            <div class="al-scan-beam"></div>
+          </div>
+          <h2 class="al-ceo-name">Mr. Qamar Zaman</h2>
+          <p class="al-ceo-role">Chief Executive Officer</p>
+        </div>
+
+        <div class="al-quick-stats">
+          <div class="al-qstat">
+            <strong>24/7</strong>
+            <span>Home Sampling</span>
+          </div>
+          <div class="al-qstat">
+            <strong>100%</strong>
+            <span>Quality &amp; Ethics</span>
+          </div>
+        </div>
+      </aside>
+
+      <div class="al-dossier">
+        <div>
+          <div class="al-tabs" role="tablist">
+            <button class="al-tab active" onclick="alOpenTab(event, 'al-v1')">Core Vision</button>
+            <button class="al-tab" onclick="alOpenTab(event, 'al-v2')">Quality &amp; Team</button>
+            <button class="al-tab" onclick="alOpenTab(event, 'al-v3')">Full Message</button>
+          </div>
+
+          <div id="al-v1" class="al-tab-pane active">
+            <blockquote class="al-quote-box">
+              "At Aspire Lahore Lab, we believe that accurate diagnosis is the foundation of quality healthcare. Our commitment to excellence drives us to invest in the latest technology, recruit the best talent, and maintain the highest standards of quality and ethics."
+            </blockquote>
+            <div class="al-copy">
+              <p><strong>Dear Patients, Partners, and Team Members,</strong></p>
+              <p>It is with great pride and enthusiasm that I welcome you to Aspire Lahore Lab &amp; Diagnostic Center. Since our inception, we have been committed to providing accurate, reliable, and timely diagnostic services to the people of Punjab.</p>
+            </div>
+          </div>
+
+          <div id="al-v2" class="al-tab-pane">
+            <blockquote class="al-quote-box">
+              "We understand that accurate diagnosis is crucial for effective treatment, and we take this responsibility very seriously."
+            </blockquote>
+            <div class="al-copy">
+              <p>Our team of experienced pathologists, radiologists, and technicians works tirelessly to ensure that every report we deliver meets the highest standards of quality.</p>
+              <p>As we continue to grow and expand our network of collection centers, we are constantly investing in state-of-the-art equipment and training our staff to stay at the forefront of diagnostic medicine.</p>
+            </div>
+          </div>
+
+          <div id="al-v3" class="al-tab-pane">
+            <div class="al-copy">
+              <p><strong>Dear Patients, Partners, and Team Members,</strong></p>
+              <p>It is with great pride and enthusiasm that I welcome you to Aspire Lahore Lab &amp; Diagnostic Center. Since our inception, we have been committed to providing accurate, reliable, and timely diagnostic services to the people of Punjab.</p>
+              <p>Our team of experienced pathologists, radiologists, and technicians works tirelessly to ensure that every report we deliver meets the highest standards of quality. We understand that accurate diagnosis is crucial for effective treatment, and we take this responsibility very seriously.</p>
+              <p>As we continue to grow and expand our network of collection centers, our commitment to quality and patient care remains unwavering. We are constantly investing in state-of-the-art equipment and training our staff to stay at the forefront of diagnostic medicine.</p>
+              <p>Thank you for trusting us with your healthcare needs. We are honored to be your preferred diagnostic partner.</p>
+            </div>
+          </div>
+        </div>
+
+        <footer class="al-dossier-foot">
+          <div class="al-sig-group">
+            <svg class="al-sig-svg" viewBox="0 0 120 40">
+              <path d="M8,28 C18,10 26,34 38,18 C46,8 52,30 64,20 C76,12 84,26 112,16" />
+            </svg>
+            <div class="al-sig-text">
+              <strong>Mr. Qamar Zaman</strong>
+              <span>CEO &bull; Aspire Lahore Lab</span>
+            </div>
+          </div>
+          <div class="al-btn-group">
+            <a href="/contact/" class="al-btn-primary">Book Home Sampling</a>
+            <a href="/services/" class="al-btn-outline">Explore Tests</a>
+          </div>
+        </footer>
+      </div>
+    </div>
+
+    <!-- 3. 4-Card Diagnostic Excellence Grid -->
+    <div class="al-pillars-row">
+      <div class="al-pillar-card">
+        <div class="al-pillar-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 18h8"/><path d="M3 22h18"/><path d="M14 22a7 7 0 1 0 0-14h-1"/><path d="M9 14h2"/><path d="M9 12a2 2 0 0 1-2-2V6h6v4a2 2 0 0 1-2 2Z"/></svg>
+        </div>
+        <h4>Latest Technology</h4>
+        <p>Automated analyzers delivering high-precision diagnostic results.</p>
+      </div>
+      <div class="al-pillar-card">
+        <div class="al-pillar-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+        </div>
+        <h4>Expert Specialists</h4>
+        <p>Qualified pathologists, radiologists, and trained lab technicians.</p>
+      </div>
+      <div class="al-pillar-card">
+        <div class="al-pillar-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+        </div>
+        <h4>Timely Reporting</h4>
+        <p>Fast turnaround times with reliable digital report access.</p>
+      </div>
+      <div class="al-pillar-card">
+        <div class="al-pillar-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg>
+        </div>
+        <h4>Ethical Standards</h4>
+        <p>Strict quality control and transparent patient-first care.</p>
+      </div>
+    </div>
+
+    <!-- 4. Journey Milestone Strip -->
+    <div class="al-journey-strip">
+      <div class="al-step">
+        <span>Phase 01</span>
+        <strong>Foundation of Trust</strong>
+        <p>Established with a mission to bring accurate diagnostics to Punjab.</p>
+      </div>
+      <div class="al-step">
+        <span>Phase 02</span>
+        <strong>Modern Automation</strong>
+        <p>Equipped labs with state-of-the-art diagnostic systems.</p>
+      </div>
+      <div class="al-step">
+        <span>Phase 03</span>
+        <strong>Network Expansion</strong>
+        <p>Growing collection centers for accessible community healthcare.</p>
+      </div>
+      <div class="al-step">
+        <span>Phase 04</span>
+        <strong>24/7 Digital Care</strong>
+        <p>Round-the-clock home sampling and instant online patient reports.</p>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<script>
+  function alOpenTab(evt, paneId) {
+    var panes = document.getElementsByClassName("al-tab-pane");
+    for (var i = 0; i < panes.length; i++) panes[i].classList.remove("active");
+    var tabs = document.getElementsByClassName("al-tab");
+    for (var i = 0; i < tabs.length; i++) tabs[i].classList.remove("active");
+    document.getElementById(paneId).classList.add("active");
+    evt.currentTarget.classList.add("active");
+  }
+</script>

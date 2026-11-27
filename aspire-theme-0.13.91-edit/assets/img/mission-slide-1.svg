@@ -1,0 +1,11 @@
+<svg viewBox="0 0 560 380" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+<circle cx="280" cy="190" r="151" fill="#fff" stroke="#d9e7dd" stroke-width="3"/><circle cx="280" cy="190" r="128" stroke="#dce9df" stroke-width="2" stroke-dasharray="4 11"/>
+<path d="M280 55v42m0 186v42M145 190h42m186 0h42" stroke="#c5d5ca" stroke-width="6" stroke-linecap="round"/>
+<path class="mission-orbit" d="M163 134c28-49 79-81 137-81 87 0 158 62 172 145" stroke="#149447" stroke-width="4" stroke-linecap="round" stroke-dasharray="9 12"/>
+<path d="M247 115h66v23l-13 18v76l50 65c9 12 1 29-14 29H224c-15 0-23-17-14-29l50-65v-76l-13-18Z" fill="#fff" stroke="#20282e" stroke-width="7" stroke-linejoin="round"/>
+<path class="mission-liquid" d="M267 211h26v28l37 49c4 5 1 11-5 11h-90c-6 0-9-6-5-11l37-49Z" fill="#cfe9d8"/>
+<path d="M267 211h26m-26 13h26" stroke="#149447" stroke-width="4" stroke-linecap="round"/>
+<circle class="mission-bubble bubble-a" cx="270" cy="257" r="7" fill="#149447"/><circle class="mission-bubble bubble-b" cx="290" cy="271" r="5" fill="#c81924"/><circle class="mission-bubble bubble-c" cx="280" cy="244" r="4" fill="#149447"/>
+<g class="mission-star"><path d="m280 151 8 16 18 3-13 12 3 18-16-9-16 9 3-18-13-12 18-3Z" fill="#c81924"/></g>
+<circle cx="124" cy="250" r="10" fill="#149447"/><circle cx="426" cy="113" r="10" fill="#c81924"/><circle cx="426" cy="273" r="7" fill="#149447"/>
+</svg>

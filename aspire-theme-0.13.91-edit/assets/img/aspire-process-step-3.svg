@@ -1,0 +1,23 @@
+<svg viewBox="0 0 500 350" xmlns="http://www.w3.org/2000/svg"><style>@keyframes aspireIllustrationFloat{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}.svg-float{transform-box:fill-box;transform-origin:center;animation:aspireIllustrationFloat 3.5s ease-in-out infinite}</style>
+          <rect width="500" height="350" fill="#FFF9F9"/>
+          <circle cx="250" cy="175" r="120" fill="#B30000" fill-opacity="0.05"/>
+          <g class="svg-float">
+            <!-- Report Document -->
+            <rect x="160" y="55" width="180" height="240" rx="14" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="3"/>
+            <!-- Report Header -->
+            <rect x="180" y="75" width="140" height="26" rx="6" fill="#B30000"/>
+            <rect x="190" y="85" width="75" height="6" rx="3" fill="#FFFFFF"/>
+            <!-- Report Lines -->
+            <rect x="180" y="120" width="140" height="10" rx="5" fill="#F0F0F0"/>
+            <rect x="180" y="120" width="90" height="10" rx="5" fill="#1A1A1A"/>
+            <rect x="180" y="145" width="140" height="10" rx="5" fill="#F0F0F0"/>
+            <rect x="180" y="145" width="115" height="10" rx="5" fill="#B30000"/>
+            <rect x="180" y="170" width="140" height="10" rx="5" fill="#F0F0F0"/>
+            <rect x="180" y="170" width="75" height="10" rx="5" fill="#1A1A1A"/>
+            <rect x="180" y="195" width="140" height="10" rx="5" fill="#F0F0F0"/>
+            <rect x="180" y="195" width="105" height="10" rx="5" fill="#1A1A1A"/>
+            <!-- Verified Seal -->
+            <circle cx="325" cy="245" r="32" fill="#B30000" stroke="#FFFFFF" stroke-width="4"/>
+            <path d="M312 245l9 9 17-18" fill="none" stroke="#FFFFFF" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+          </g>
+        </svg>

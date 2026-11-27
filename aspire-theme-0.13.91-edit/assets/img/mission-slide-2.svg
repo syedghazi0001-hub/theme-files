@@ -1,0 +1,9 @@
+<svg viewBox="0 0 560 380" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+<circle cx="280" cy="190" r="151" fill="#fff" stroke="#d9e7dd" stroke-width="3"/><circle cx="280" cy="190" r="126" stroke="#dce9df" stroke-width="2" stroke-dasharray="4 11"/>
+<path class="vision-sunrise" d="M151 251a129 129 0 0 1 258 0" fill="#eaf5ee" stroke="#149447" stroke-width="4"/>
+<path d="M174 251h212" stroke="#20282e" stroke-width="7" stroke-linecap="round"/><path d="M204 219h152M225 187h110M249 155h62" stroke="#c6d3ca" stroke-width="5" stroke-linecap="round"/>
+<g class="vision-beacon"><path d="m280 100 18 75-18 15-18-15Z" fill="#c81924"/><circle cx="280" cy="190" r="16" fill="#fff" stroke="#20282e" stroke-width="5"/><path d="M280 87v-24m-54 47-18-17m126 17 18-17" stroke="#c81924" stroke-width="5" stroke-linecap="round"/></g>
+<path class="vision-ray ray-one" d="M280 55v27" stroke="#e3a632" stroke-width="5" stroke-linecap="round"/><path class="vision-ray ray-two" d="m195 85 19 20" stroke="#e3a632" stroke-width="5" stroke-linecap="round"/><path class="vision-ray ray-three" d="m365 85-19 20" stroke="#e3a632" stroke-width="5" stroke-linecap="round"/>
+<path d="M174 276h212" stroke="#149447" stroke-width="3" stroke-linecap="round" stroke-dasharray="6 10"/>
+<circle class="vision-star star-one" cx="164" cy="143" r="7" fill="#c81924"/><circle class="vision-star star-two" cx="394" cy="151" r="7" fill="#149447"/><circle class="vision-star star-three" cx="210" cy="307" r="6" fill="#e3a632"/>
+</svg>

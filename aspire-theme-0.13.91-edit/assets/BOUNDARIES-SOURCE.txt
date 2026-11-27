@@ -1,0 +1,6 @@
+Pakistan administrative boundary data used by the decorative, non-survey map:
+geoBoundaries, PAK ADM1 simplified GeoJSON
+Source: https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/PAK/ADM1/geoBoundaries-PAK-ADM1_simplified.geojson
+Project and license details: https://www.geoboundaries.org/
+
+Attribution is displayed below the public map. This outline is for visual location browsing only, not legal or surveying use.

@@ -1,0 +1,11 @@
+Catalogue category photography (downloaded from Pexels photo pages; compressed locally to WebP):
+- catalogue-tests.webp: https://www.pexels.com/photo/person-holding-a-blood-sample-in-a-test-tube-8460346/ (image result showing blood sample handling; thumbnail source Pexels).
+- catalogue-health-card.webp: generated photo-realistic local asset showing a hand holding an Aspire Health Card prominently in a clinic setting (not vector art).
+- catalogue-radiology.webp: https://www.pexels.com/photo/diagnosis-device-in-hospital-13176452/ (CT scanner room photograph).
+- catalogue-ultrasound.webp: https://www.pexels.com/photo/photo-of-person-using-ultrasound-scan-7088491/ (ultrasound equipment with the patient under a covering; no exposed torso).
+- Aspire Why Choose sample collection photo: generated photo-realistic, locally compressed WebP specifically for the sample-collection slide.
+
+Process carousel photos:
+- process-step-online.webp: https://www.pexels.com/photo/patient-having-an-online-appointment-with-a-doctor-using-laptop-7195084/ (Pexels telehealth photo).
+- process-step-report.webp: https://www.pexels.com/photo/doctor-discussing-medical-report-with-patient-39192334/ (Pexels medical-report consultation photo).
+- Aspire sample-collection photo: generated photo-realistic WebP created specifically for this panel.

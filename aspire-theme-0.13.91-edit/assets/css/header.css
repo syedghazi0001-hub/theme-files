@@ -1,0 +1,506 @@
+/*!
+ * Site header — built from the owner's supplied design (0.9.0).
+ *
+ * Every value in this file is taken from the HTML the owner sent:
+ *   top bar   #fafafa, 1px #eee bottom, 8px 4% padding, 11.5px Merriweather
+ *   main row  #fff, 18px 5% padding
+ *   logo      55×50 mark, 21px wordmark, 9.5px subtitle
+ *   phone     12px red label, 18px bold number
+ *   search    340×48 pill, 1px #c4c4c4, red 38px round button
+ *   cart      32px icon, 18px red badge
+ *   navbar    #c91119 band, 13px 6%, 14.5px links, active = #121316 pill
+ *
+ * Only additions: the mobile collapse (the supplied file had none), the active
+ * dropdown, a sticky option, and focus rings. Fonts fall back to the theme's
+ * self-hosted Manrope/Sora when Inter/Merriweather are not installed.
+ */
+
+.aspire-hdr {
+	--hdr-brand: #d9141d;
+	--hdr-navy: #2c3e50;
+	--hdr-ink: #1a1a1a;
+	--hdr-band: #c91119;
+	--hdr-pill: #121316;
+	position: relative;
+	z-index: 60;
+	width: 100%;
+	background: #fff;
+	box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+	font-family: var(--font-ui);
+}
+.admin-bar .aspire-hdr { top: 32px; }
+
+/* ------------------------------------------------------------------ 1. top bar */
+.aspire-hdr__top {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: 12px;
+	padding: 8px 4%;
+	background: #fafafa;
+	border-bottom: 1px solid #eee;
+	font-size: 11.5px;
+	color: var(--hdr-navy);
+	font-family: var(--font-display);
+}
+.aspire-hdr__top-left {
+	display: flex;
+	align-items: center;
+	gap: 12px;
+	flex-wrap: wrap;
+	min-width: 0;
+}
+.aspire-hdr__topitem {
+	display: inline-flex;
+	align-items: center;
+	gap: 6px;
+	min-width: 0;
+}
+.aspire-hdr__topitem .aspire-icon { color: var(--hdr-brand); flex: none; }
+.aspire-hdr__topitem a { color: inherit; text-decoration: none; }
+.aspire-hdr__topitem a:hover { color: var(--hdr-brand); }
+.aspire-hdr__sep { color: #ccc; }
+.aspire-hdr__emergency { color: var(--hdr-brand); font-weight: 400; }
+
+.aspire-hdr__top-right {
+	display: flex;
+	align-items: center;
+	gap: 15px;
+	flex: none;
+}
+.aspire-hdr__report {
+	display: inline-flex;
+	align-items: center;
+	gap: 6px;
+	padding: 5px 12px;
+	border: 1px solid #d0d5dd;
+	border-radius: 2px;
+	background: #fff;
+	color: var(--hdr-navy);
+	font-family: var(--font-display);
+	font-size: 11px;
+	text-decoration: none;
+	text-transform: uppercase;
+	letter-spacing: 0.02em;
+	transition: border-color 0.2s ease, color 0.2s ease, background 0.2s ease;
+}
+.aspire-hdr__report .aspire-icon { color: #555; transition: color 0.2s ease; }
+.aspire-hdr__report:hover { border-color: var(--hdr-brand); color: var(--hdr-brand); }
+.aspire-hdr__report:hover .aspire-icon { color: var(--hdr-brand); }
+
+.aspire-hdr__social {
+	display: flex;
+	align-items: center;
+	gap: 12px;
+	margin: 0;
+	padding: 0;
+	list-style: none;
+}
+.aspire-hdr__social a {
+	display: inline-flex;
+	color: #666;
+	transition: color 0.2s ease, transform 0.2s ease;
+}
+.aspire-hdr__social a:hover { color: var(--hdr-brand); transform: translateY(-1px); }
+
+/* ------------------------------------------------------------------ 2. main row */
+.aspire-hdr__main {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: 20px;
+	padding: 18px 5%;
+	background: #fff;
+}
+
+.aspire-hdr__logo {
+	display: flex;
+	align-items: center;
+	gap: 10px;
+	text-decoration: none;
+	flex: none;
+	min-width: 0;
+}
+.aspire-hdr__logoimg { max-height: 54px; width: auto; display: block; }
+.aspire-hdr__mark { display: block; width: 55px; height: 50px; flex: none; }
+.aspire-hdr__mark svg { width: 100%; height: 100%; display: block; }
+.aspire-hdr__wordmark { display: flex; flex-direction: column; line-height: 1; }
+.aspire-hdr__wordmark-main {
+	font-family: var(--font-display);
+	font-size: 21px;
+	font-weight: 700;
+	letter-spacing: -0.5px;
+	color: #2b2b2b;
+}
+.aspire-hdr__wordmark-main span { color: var(--hdr-brand); }
+.aspire-hdr__wordmark-sub {
+	margin-top: 3px;
+	font-family: var(--font-ui);
+	font-size: 9.5px;
+	font-weight: 600;
+	color: #555;
+	text-align: right;
+}
+
+.aspire-hdr__actions {
+	display: flex;
+	align-items: center;
+	gap: 35px;
+	min-width: 0;
+}
+
+/* phone block */
+.aspire-hdr__contact {
+	display: flex;
+	align-items: center;
+	gap: 12px;
+	text-decoration: none;
+	flex: none;
+}
+.aspire-hdr__phone-icon {
+	display: inline-flex;
+	color: var(--hdr-brand);
+}
+.aspire-hdr__phone-icon .aspire-icon { stroke-width: 1.6; }
+.aspire-hdr__contact-info { display: flex; flex-direction: column; }
+.aspire-hdr__contact-label {
+	margin-bottom: 2px;
+	font-size: 12px;
+	font-weight: 500;
+	color: var(--hdr-brand);
+}
+.aspire-hdr__contact-number {
+	font-family: var(--font-display);
+	font-size: 18px;
+	font-weight: 700;
+	letter-spacing: 0.3px;
+	color: var(--hdr-ink);
+}
+
+/* search pill */
+.aspire-hdr__search {
+	display: flex;
+	align-items: center;
+	gap: 0;
+	width: 340px;
+	max-width: 100%;
+	height: 48px;
+	padding: 4px 15px 4px 5px;
+	border: 1px solid #c4c4c4;
+	border-radius: 50px;
+	background: #fff;
+	transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+.aspire-hdr__search:focus-within {
+	border-color: var(--hdr-brand);
+	box-shadow: 0 0 0 3px rgba(217, 20, 29, 0.12);
+}
+.aspire-hdr__search-btn {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	flex: none;
+	width: 38px;
+	height: 38px;
+	padding: 0;
+	border: 0;
+	border-radius: 50%;
+	background: var(--hdr-brand);
+	color: #fff;
+	cursor: pointer;
+	transition: background 0.2s ease, transform 0.2s ease;
+}
+.aspire-hdr__search-btn:hover { background: #b30f17; transform: scale(1.04); }
+.aspire-hdr__search input[type="search"] {
+	flex: 1;
+	min-width: 0;
+	width: 100%;
+	padding-left: 12px;
+	border: 0;
+	outline: none;
+	background: transparent;
+	font-family: var(--font-ui);
+	font-size: 13.5px;
+	color: #333;
+}
+.aspire-hdr__search input[type="search"]::placeholder { color: #777; }
+
+/* cart */
+.aspire-hdr__cart {
+	display: flex;
+	align-items: center;
+	gap: 4px;
+	color: var(--hdr-brand);
+	text-decoration: none;
+	flex: none;
+	transition: transform 0.2s ease;
+}
+.aspire-hdr__cart:hover { transform: translateY(-1px); }
+.aspire-hdr__cart .aspire-icon { stroke-width: 1.6; }
+.aspire-hdr__cart-badge {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	width: 18px;
+	height: 18px;
+	border-radius: 50%;
+	background: var(--hdr-brand);
+	color: #fff;
+	font-size: 11px;
+	font-weight: 600;
+	font-family: var(--font-ui);
+}
+
+/* ------------------------------------------------------------------ 3. navbar */
+.aspire-hdr__nav {
+	background: var(--hdr-band);
+	padding: 13px 6%;
+}
+.aspire-hdr__navinner { display: block; }
+.aspire-hdr__nav .aspire-nav__list {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: 4px;
+	margin: 0;
+	padding: 0;
+	list-style: none;
+}
+.aspire-hdr__nav .aspire-nav__item { position: relative; }
+.aspire-hdr__nav .aspire-nav__link {
+	display: inline-block;
+	padding: 8px 16px;
+	border-radius: 30px;
+	color: #fff;
+	font-size: 14.5px;
+	font-weight: 600;
+	text-decoration: none;
+	transition: background 0.3s ease, opacity 0.3s ease;
+}
+.aspire-hdr__nav .aspire-nav__link:hover { opacity: 0.85; }
+.aspire-hdr__nav .aspire-nav__item.is-current > .aspire-nav__link {
+	padding: 9px 26px;
+	background: var(--hdr-pill);
+	opacity: 1;
+}
+.aspire-hdr__nav .aspire-nav__sub-toggle {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	width: 22px;
+	height: 22px;
+	margin-left: -8px;
+	padding: 0;
+	border: 0;
+	border-radius: 50%;
+	background: rgba(255, 255, 255, 0.18);
+	color: #fff;
+	cursor: pointer;
+	vertical-align: middle;
+}
+.aspire-hdr__nav .aspire-nav__sub-toggle .aspire-icon { width: 11px; height: 11px; }
+.aspire-hdr__nav .aspire-nav__sub {
+	position: absolute;
+	top: calc(100% + 10px);
+	left: 0;
+	z-index: 40;
+	display: none;
+	min-width: 240px;
+	margin: 0;
+	padding: 0.5rem;
+	list-style: none;
+	border-radius: 14px;
+	background: #fff;
+	box-shadow: 0 26px 60px -30px rgba(11, 13, 18, 0.55), inset 0 0 0 1px var(--line);
+}
+.aspire-hdr__nav .aspire-nav__item.is-open > .aspire-nav__sub,
+.aspire-hdr__nav .aspire-nav__item:focus-within > .aspire-nav__sub { display: block; }
+.aspire-hdr__nav .aspire-nav__sub a {
+	display: block;
+	padding: 0.52rem 0.7rem;
+	border-radius: 9px;
+	color: var(--ink-2);
+	font-size: 0.84rem;
+	font-weight: 600;
+	text-decoration: none;
+}
+.aspire-hdr__nav .aspire-nav__sub a:hover { background: var(--surface-2); color: var(--hdr-brand); }
+.aspire-hdr__nav .aspire-nav__toggle { display: none; }
+
+/* ------------------------------------------------------------------ responsive */
+@media (max-width: 1240px) {
+	.aspire-hdr__actions { gap: 18px; }
+	.aspire-hdr__search { width: 250px; }
+	.aspire-hdr__contact-label { display: none; }
+	.aspire-hdr__nav { padding-inline: 4%; }
+	.aspire-hdr__nav .aspire-nav__link { font-size: 13.5px; padding: 8px 12px; }
+}
+
+@media (max-width: 1080px) {
+	.aspire-hdr__search { width: 190px; height: 44px; }
+	.aspire-hdr__nav .aspire-nav__link { font-size: 12.5px; padding: 7px 9px; }
+	.aspire-hdr__nav .aspire-nav__item.is-current > .aspire-nav__link { padding: 8px 14px; }
+	.aspire-hdr__wordmark-main { font-size: 18px; }
+}
+
+@media (max-width: 1000px) {
+	.aspire-hdr__topitem--email,
+	.aspire-hdr__top-left .aspire-hdr__sep { display: none; }
+	.aspire-hdr__search { width: 200px; height: 44px; }
+	.aspire-hdr__search-btn { width: 34px; height: 34px; }
+	.aspire-hdr__nav { padding: 12px 4%; }
+	.aspire-hdr__nav .aspire-nav__link { padding: 7px 12px; font-size: 13.5px; }
+	.aspire-hdr__nav .aspire-nav__item.is-current > .aspire-nav__link { padding: 8px 18px; }
+}
+
+/* Tablet / phone: the design's three rows keep their shape, but the search
+   becomes a button and the red band becomes the Menu toggle + panel. */
+@media (max-width: 860px) {
+	.aspire-hdr__top { padding: 7px 4%; font-size: 10.5px; }
+	.aspire-hdr__top-left { gap: 8px; }
+	.aspire-hdr__topitem--hours { display: none; }
+	.aspire-hdr__emergency { display: none; }
+	.aspire-hdr__main { padding: 14px 4%; gap: 12px; }
+	.aspire-hdr__mark { width: 44px; height: 40px; }
+	.aspire-hdr__wordmark-main { font-size: 18px; }
+	.aspire-hdr__wordmark-sub { font-size: 8.5px; }
+	.aspire-hdr__actions { gap: 14px; }
+	.aspire-hdr__contact-number { font-size: 15px; }
+	.aspire-hdr__search { display: none; }
+	.aspire-hdr__cart .aspire-icon { width: 22px; height: 22px; }
+
+	.aspire-hdr__nav { padding: 0; position: relative; }
+	.aspire-hdr__navinner { padding: 8px 4%; display: flex; align-items: center; }
+	.aspire-hdr__nav .aspire-nav__toggle {
+		display: inline-flex;
+		align-items: center;
+		gap: 8px;
+		padding: 9px 16px;
+		border: 0;
+		border-radius: 30px;
+		background: rgba(255, 255, 255, 0.16);
+		color: #fff;
+		font-size: 14px;
+		font-weight: 700;
+		cursor: pointer;
+	}
+	.aspire-hdr__nav .aspire-nav__list {
+		position: absolute;
+		top: 100%;
+		left: 0;
+		right: 0;
+		z-index: 50;
+		display: none;
+		max-height: calc(100vh - 60px);
+		overflow-y: auto;
+		-webkit-overflow-scrolling: touch;
+		flex-direction: column;
+		align-items: stretch;
+		gap: 2px;
+		padding: 0.7rem 4% 1rem;
+		background: var(--hdr-band);
+		box-shadow: 0 24px 40px -28px rgba(0, 0, 0, 0.6);
+	}
+	.aspire-hdr__nav .aspire-nav__list.is-open,
+	.aspire-hdr__nav.is-open .aspire-nav__list { display: flex; }
+	.aspire-hdr__nav.is-open .aspire-nav__toggle { background: #121316; }
+	.aspire-hdr__nav .aspire-nav__link { display: block; padding: 12px 14px; font-size: 15px; }
+	.aspire-hdr__nav .aspire-nav__item.is-current > .aspire-nav__link { padding: 12px 14px; }
+	.aspire-hdr__nav .aspire-nav__sub {
+		position: static;
+		display: none;
+		margin-top: 4px;
+		box-shadow: none;
+	}
+	.aspire-hdr__nav .aspire-nav__item.is-open > .aspire-nav__sub { display: block; }
+	.aspire-hdr__nav .aspire-nav__sub-toggle {
+		position: absolute;
+		right: 10px;
+		top: 10px;
+		background: rgba(0, 0, 0, 0.22);
+	}
+}
+
+@media (max-width: 520px) {
+	.aspire-hdr__top { justify-content: center; }
+	.aspire-hdr__top-left { justify-content: center; text-align: center; }
+	.aspire-hdr__top-right { display: none; }
+	.aspire-hdr__phone-icon { display: none; }
+	.aspire-hdr__contact { gap: 0; }
+	.aspire-hdr__contact-number { font-size: 14px; }
+	.aspire-hdr__main { padding: 12px 4%; }
+	.aspire-hdr__wordmark-main { font-size: 16.5px; }
+	.aspire-hdr__mark { width: 38px; height: 35px; }
+}
+
+/* Sticky header (off by default; see Customize → Aspire Shell) */
+.aspire-hdr--sticky {
+	position: sticky;
+	top: 0;
+	z-index: 80;
+	backdrop-filter: blur(6px);
+}
+.aspire-hdr--sticky .aspire-hdr__top { transition: max-height 0.3s ease, opacity 0.3s ease; }
+.aspire-hdr--shrink .aspire-hdr__top { max-height: 0; overflow: hidden; opacity: 0; border: 0; padding-block: 0; }
+
+/* Phone: the phone block was pushing the row 95px past the screen. The number is
+   shown, the label and icon drop, and the logo is allowed to shrink. */
+@media (max-width: 640px) {
+	.aspire-hdr__main { flex-wrap: nowrap; gap: 8px; }
+	.aspire-hdr__logo { min-width: 0; flex: 1 1 auto; }
+	.aspire-hdr__logoimg { max-width: 132px; max-height: 42px; }
+	.aspire-hdr__wordmark { min-width: 0; }
+	.aspire-hdr__actions { flex: none; gap: 10px; min-width: 0; }
+	.aspire-hdr__contact { flex: none; }
+	.aspire-hdr__contact-label { display: none; }
+	.aspire-hdr__phone-icon { display: none; }
+	.aspire-hdr__contact-number { font-size: 14px; white-space: nowrap; }
+}
+
+@media (max-width: 400px) {
+	.aspire-hdr__wordmark-sub { display: none; }
+	.aspire-hdr__wordmark-main { font-size: 15px; }
+	.aspire-hdr__contact-number { font-size: 13px; letter-spacing: 0; }
+}
+
+/* Desktop hover/focus opens both Services and About; mobile remains click/tap. */
+@media (min-width: 861px) {
+	.aspire-hdr__nav .aspire-nav__item.has-children:hover > .aspire-nav__sub,
+	.aspire-hdr__nav .aspire-nav__item.has-children:focus-within > .aspire-nav__sub {
+		visibility: visible;
+		opacity: 1;
+		transform: translateY(0);
+		pointer-events: auto;
+	}
+}
+
+@media (min-width: 861px) { .aspire-hdr__nav .aspire-nav__sub-toggle { display:none !important; } }
+@media (max-width: 860px) { .aspire-hdr__nav .aspire-nav__sub-toggle { display:none !important; } }
+
+/* Keep the hover path connected: the transparent bridge prevents the pointer
+   crossing the visual gap between the nav item and its floating submenu. */
+@media (min-width: 861px) {
+  .aspire-hdr__nav .aspire-nav__sub { top: 100%; padding-top: 14px; background-clip: content-box; }
+  .aspire-hdr__nav .aspire-nav__item.has-children::after {
+    content: ""; position: absolute; z-index: 39; left: 0; right: 0; top: 100%; height: 16px;
+  }
+  .aspire-hdr__nav .aspire-nav__item.has-children:hover > .aspire-nav__sub,
+  .aspire-hdr__nav .aspire-nav__item.has-children:focus-within > .aspire-nav__sub { display: block; }
+}
+
+/* The admin toolbar already occupies document flow; do not offset the normal
+   header a second 32px downward. Only sticky headers need to clear that bar. */
+.admin-bar .aspire-hdr:not(.aspire-hdr--sticky) { top:auto; }
+.admin-bar .aspire-hdr--sticky { top:32px; }
+@media(max-width:782px) { .admin-bar .aspire-hdr--sticky { top:46px; } }
+
+/* Slimmer desktop red nav strip without changing the masthead/header layout. */
+@media(min-width:861px) {
+  .aspire-hdr__nav { padding:5px 6%; }
+  .aspire-hdr__nav .aspire-nav__list { min-height:48px; }
+}
+/* More usable, balanced social controls in the top utility header. */
+.aspire-hdr__social{gap:10px;}
+.aspire-hdr__social a{display:grid;place-items:center;width:36px;height:36px;border-radius:50%;}
+.aspire-hdr__social svg,.aspire-hdr__social .aspire-icon{width:20px;height:20px;}
+@media(max-width:700px){.aspire-hdr__social{gap:6px}.aspire-hdr__social a{width:34px;height:34px}}
